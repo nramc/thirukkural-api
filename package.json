@@ -21,7 +21,7 @@
     },
     "dependencies": {
         "@ai-sdk/openai": "4.0.133",
-        "@ai-sdk/react": "4.0.198",
+        "@ai-sdk/react": "4.0.199",
         "@base-ui/react": "1.9.0",
         "@next/third-parties": "16.5.1",
         "@openrouter/ai-sdk-provider": "3.1.0",
