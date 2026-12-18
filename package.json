@@ -28,7 +28,7 @@
         "@streamdown/cjk": "1.0.7",
         "@streamdown/code": "2.0.1",
         "@streamdown/math": "1.1.0",
-        "@streamdown/mermaid": "1.0.5",
+        "@streamdown/mermaid": "1.0.6",
         "@tailwindcss/postcss": "4.3.3",
         "@vercel/functions": "3.13.0",
         "ai": "7.1.5",
