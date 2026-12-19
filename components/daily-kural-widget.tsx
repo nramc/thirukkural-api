@@ -106,7 +106,7 @@ export default function DailyKuralWidget() {
             </div>
 
             <blockquote className="relative mt-6 rounded-3xl border border-white/15 bg-white/10 p-5 pb-16 font-serif font-medium leading-9 text-white shadow-inner shadow-white/5 sm:p-6 sm:pb-16 sm:leading-10">
-                <TamilKural lines={kural.kural} className="text-[clamp(1.25rem,4.5vw,1.5rem)]" />
+                <TamilKural lines={kural.kural} maxFontSize={24} />
                 <div className="absolute bottom-4 right-4 sm:right-5">
                     <Link
                         href={getKuralChatHref(kural)}
@@ -125,9 +125,7 @@ export default function DailyKuralWidget() {
             </blockquote>
 
             <div className="mt-6 rounded-2xl border border-amber-200/25 bg-amber-200/10 p-4 text-sm leading-6 text-blue-50">
-                <p className="mb-1 text-xs font-bold uppercase tracking-[0.16em] text-amber-200">
-                    {isTamilExplanation ? 'தமிழ் விளக்கம்' : 'In today’s words'}
-                </p>
+                <p className="mb-1 text-xs font-bold uppercase tracking-[0.16em] text-amber-200">{isTamilExplanation ? 'தமிழ் விளக்கம்' : 'In today’s words'}</p>
                 <p lang={isTamilExplanation ? 'ta' : 'en'}>{isTamilExplanation ? kural.meaning.ta_mu_va : kural.meaning.en_modern}</p>
             </div>
 

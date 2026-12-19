@@ -92,7 +92,7 @@ export default function Home() {
                             </p>
                         </div>
 
-                        <div className="rounded-3xl bg-linear-to-br from-blue-700 to-indigo-900 p-6 text-white shadow-xl shadow-blue-900/20 sm:p-9">
+                        <div className="min-w-0 rounded-3xl bg-linear-to-br from-blue-700 to-indigo-900 p-6 text-white shadow-xl shadow-blue-900/20 sm:p-9">
                             <DailyKuralWidget />
                         </div>
                     </div>

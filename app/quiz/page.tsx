@@ -341,7 +341,7 @@ export default function KuralQuizPage() {
                                         <span className="absolute -top-4 left-4 font-serif text-5xl leading-none text-blue-200" aria-hidden="true">
                                             “
                                         </span>
-                                        <TamilKural lines={round.target.kural} className="text-[clamp(1.25rem,4.5vw,1.75rem)]" />
+                                        <TamilKural lines={round.target.kural} maxFontSize={28} />
                                     </blockquote>
                                 </div>
 

@@ -42,7 +42,7 @@ function getDescription(kural: NonNullable<ReturnType<typeof getKuralFromParams>
         : `Read Thirukkural ${kural.number} from the chapter ${chapterName}, with the original Tamil couplet and traditional meanings.`;
 }
 
-export async function generateStaticParams() {
+export function generateStaticParams() {
     return Array.from({ length: MAX_KURAL_NUMBER }, (_, index) => ({ id: String(index + MIN_KURAL_NUMBER) }));
 }
 
@@ -158,7 +158,7 @@ export default async function KuralPage({ params }: Readonly<KuralPageProps>) {
                                     </span>
                                 </div>
                                 <blockquote className="mt-4 font-serif leading-[2.7rem] text-blue-950 sm:leading-14">
-                                    <TamilKural lines={kural.kural} className="text-[clamp(1.25rem,5vw,1.875rem)]" />
+                                    <TamilKural lines={kural.kural} maxFontSize={30} />
                                 </blockquote>
                                 <div className="absolute bottom-5 right-5 sm:right-8">
                                     <Link
