@@ -68,15 +68,25 @@ async function fetchDistinctRandomKurals(count: number, excludeNumbers: Set<numb
     let attempts = 0;
     const maxAttempts = count * 10 + 30;
 
-    while (collected.size < count && attempts < maxAttempts) {
-        attempts += 1;
-        const kural = await fetchRandomKural(signal);
-        if (!excludeNumbers.has(kural.number) && !collected.has(kural.number)) {
-            collected.set(kural.number, kural);
+    const collectBatch = async (): Promise<Kural[]> => {
+        if (collected.size >= count || attempts >= maxAttempts) {
+            return [...collected.values()];
         }
-    }
 
-    return [...collected.values()];
+        const batchSize = Math.min(count - collected.size, maxAttempts - attempts);
+        attempts += batchSize;
+        const kurals = await Promise.all(Array.from({ length: batchSize }, () => fetchRandomKural(signal)));
+
+        for (const kural of kurals) {
+            if (!excludeNumbers.has(kural.number) && !collected.has(kural.number)) {
+                collected.set(kural.number, kural);
+            }
+        }
+
+        return collectBatch();
+    };
+
+    return collectBatch();
 }
 
 function buildRound(kurals: Kural[], meaningKey: QuizMeaningKey): QuizRound {
