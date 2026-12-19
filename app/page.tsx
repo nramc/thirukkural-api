@@ -65,7 +65,7 @@ export default function Home() {
                                 alt="Thirukkural palm leaf and Tamil script"
                                 width={1024}
                                 height={1024}
-                                priority
+                                preload
                                 className="h-auto w-full drop-shadow-xl"
                             />
                             <div className="absolute -bottom-4 -left-3 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 shadow-lg shadow-amber-900/10 sm:-left-8">
