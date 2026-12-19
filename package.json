@@ -29,7 +29,7 @@
         "@streamdown/code": "2.0.1",
         "@streamdown/math": "1.1.0",
         "@streamdown/mermaid": "1.0.6",
-        "@tailwindcss/postcss": "4.3.3",
+        "@tailwindcss/postcss": "4.3.5",
         "@vercel/functions": "3.13.0",
         "ai": "7.1.7",
         "class-variance-authority": "0.7.1",
@@ -41,7 +41,7 @@
         "react-dom": "19.3.1",
         "streamdown": "2.8.2",
         "tailwind-merge": "3.7.3",
-        "tailwindcss": "4.3.3",
+        "tailwindcss": "4.3.5",
         "use-stick-to-bottom": "1.1.6"
     },
     "devDependencies": {
