@@ -3,15 +3,9 @@
     "extends": ["config:recommended"],
     "rangeStrategy": "pin",
     "minimumReleaseAge": "3 days",
-    "automerge": false,
+    "automerge": true,
     "automergeStrategy": "fast-forward",
     "automergeType": "pr",
     "platformAutomerge": true,
-    "packageRules": [
-        {
-            "matchUpdateTypes": ["patch", "minor"],
-            "automerge": true,
-            "automergeType": "pr"
-        }
-    ]
+    "packageRules": []
 }

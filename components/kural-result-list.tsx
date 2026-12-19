@@ -35,7 +35,7 @@ export default function KuralResultList({ kurals, total = kurals.length, showPos
                         <div className="border-l-4 border-blue-600 bg-linear-to-br from-blue-50 to-indigo-50 px-5 py-6 sm:px-7">
                             <p className="text-xs font-bold uppercase tracking-[0.16em] text-blue-600">Tamil original · தமிழ்</p>
                             <blockquote className="mt-3 font-serif leading-10 text-blue-950 sm:leading-[2.7rem]">
-                                <TamilKural lines={kural.kural} className="text-[clamp(1.25rem,4.5vw,1.5rem)]" />
+                                <TamilKural lines={kural.kural} maxFontSize={24} />
                             </blockquote>
                         </div>
                         <div className="border-t border-slate-100 px-5 py-6 sm:px-7" lang="en">

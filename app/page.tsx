@@ -65,7 +65,7 @@ export default function Home() {
                                 alt="Thirukkural palm leaf and Tamil script"
                                 width={1024}
                                 height={1024}
-                                priority
+                                preload
                                 className="h-auto w-full drop-shadow-xl"
                             />
                             <div className="absolute -bottom-4 -left-3 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 shadow-lg shadow-amber-900/10 sm:-left-8">
@@ -92,7 +92,7 @@ export default function Home() {
                             </p>
                         </div>
 
-                        <div className="rounded-3xl bg-linear-to-br from-blue-700 to-indigo-900 p-6 text-white shadow-xl shadow-blue-900/20 sm:p-9">
+                        <div className="min-w-0 rounded-3xl bg-linear-to-br from-blue-700 to-indigo-900 p-6 text-white shadow-xl shadow-blue-900/20 sm:p-9">
                             <DailyKuralWidget />
                         </div>
                     </div>

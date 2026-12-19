@@ -47,7 +47,7 @@ export default function AppMenu() {
                             width={44}
                             height={44}
                             className="size-9 object-contain sm:size-10"
-                            priority
+                            preload
                         />
                     </span>
                     <span className="sm:block">
