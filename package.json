@@ -30,7 +30,7 @@
         "@streamdown/math": "1.1.0",
         "@streamdown/mermaid": "1.0.6",
         "@tailwindcss/postcss": "4.3.5",
-        "@vercel/functions": "4.0.5",
+        "@vercel/functions": "4.0.6",
         "ai": "7.1.15",
         "class-variance-authority": "0.7.1",
         "clsx": "2.1.1",
