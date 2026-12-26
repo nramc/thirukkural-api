@@ -31,7 +31,7 @@
         "@streamdown/mermaid": "1.0.6",
         "@tailwindcss/postcss": "4.3.5",
         "@vercel/functions": "4.0.7",
-        "ai": "7.1.17",
+        "ai": "7.1.18",
         "class-variance-authority": "0.7.1",
         "clsx": "2.1.1",
         "lucide-react": "1.95.0",
