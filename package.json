@@ -26,7 +26,7 @@
         "@next/third-parties": "16.5.3",
         "@openrouter/ai-sdk-provider": "3.1.0",
         "@streamdown/cjk": "1.0.8",
-        "@streamdown/code": "2.0.1",
+        "@streamdown/code": "2.0.2",
         "@streamdown/math": "1.1.0",
         "@streamdown/mermaid": "1.0.6",
         "@tailwindcss/postcss": "4.3.5",
